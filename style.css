@@ -1,0 +1,16 @@
+body.dark-mode {
+  background-color: #111;
+  color: white;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+  background-color: #222;
+  color: white;
+}
+
+.anime-item {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+}

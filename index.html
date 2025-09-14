@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime & TV Series Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Anime & TV Series Tracker</h1>
+    <nav>
+      <ul>
+        <li><a href="#">All</a></li>
+        <li><a href="#">Watching</a></li>
+        <li><a href="#">Completed</a></li>
+        <li><a href="#">On Hold</a></li>
+        <li><a href="#">Dropped</a></li>
+        <li><a href="#">Plan to Watch</a></li>
+      </ul>
+    </nav>
+    <button id="toggle-theme">🌙 Dark Mode</button>
+  </header>
+
+  <main>
+    <!-- Filters -->
+    <section id="filters">
+      <h2>Filter Anime</h2>
+      <input type="text" id="filter-genre" placeholder="Genre">
+      <input type="number" id="filter-year" placeholder="Release Year">
+      <button id="filter-btn">Filter</button>
+      <button id="clear-filter">Clear</button>
+    </section>
+
+    <!-- Watchlist -->
+    <h2>My Watchlist</h2>
+    <div class="watchlist" id="watchlist"></div>
+
+    <!-- Add New Anime -->
+    <section id="add-anime">
+      <h2>Add New Anime</h2>
+      <input type="text" id="anime-title" placeholder="Anime Title">
+      <input type="number" id="total-episodes" placeholder="Total Episodes">
+      <input type="text" id="anime-genre" placeholder="Genre">
+      <input type="number" id="anime-year" placeholder="Release Year">
+      <input type="text" id="anime-link" placeholder="Streaming Link">
+      <button id="add-btn">Add to Watchlist</button>
+    </section>
+
+    <!-- Discussions -->
+    <section id="clubs">
+      <h2>Clubs & Discussions</h2>
+      <textarea placeholder="Start a discussion..."></textarea>
+      <button id="post-discussion">Post</button>
+      <ul id="discussion-board"></ul>
+    </section>
+
+    <!-- Polls -->
+    <section id="polls">
+      <h2>Poll: Best Anime Character?</h2>
+      <button class="poll-btn">Naruto</button>
+      <button class="poll-btn">Sasuke</button>
+      <button class="poll-btn">Sakura</button>
+      <p id="poll-result"></p>
+    </section>
+
+    <!-- Analytics -->
+    <section id="analytics">
+      <h2>Analytics Dashboard</h2>
+      <p id="total-anime"></p>
+      <p id="total-episodes"></p>
+      <p id="completed-percentage"></p>
+      <button id="share-watchlist">Copy Watchlist JSON</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Anime Tracker | Made by Preethi</p>
+  </footer>
+<footer>
+  <p>© 2025 Anime Tracker | Made by Preethi</p>
+</footer>
+
+<div id="commentsContainer"></div>
+
+<h3>Add Comment</h3>
+<form id="commentForm">
+  <input type="text" id="username" placeholder="Your name" />
+  <textarea id="commentText" placeholder="Your comment"></textarea>
+  <button type="submit">Add Comment</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
